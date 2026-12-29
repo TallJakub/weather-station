@@ -5,3 +5,5 @@ void setup_server();
 void handle_server();
 
 #endif
+struct Telemetry_Sample;
+Telemetry_Sample read_telemetry_mock();
