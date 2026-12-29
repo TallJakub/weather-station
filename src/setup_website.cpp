@@ -57,7 +57,7 @@ const char index_html[] PROGMEM = R"rawliteral(
                         text: 'Temperature [°C]'
                     },
                     scales: {
-                        yAxes: [{ticks: {min: 7, max:7.4}}],
+                        yAxes: [{ticks: {min: Math.floor(Math.min(...temperatureValues) * 0.95), max: Math.ceil(Math.max(...temperatureValues) * 1.05)}}],
                     }
                 }
                 });
@@ -83,7 +83,7 @@ const char index_html[] PROGMEM = R"rawliteral(
                             text: 'Humidity [%]'
                         },
                         scales: {
-                            yAxes: [{ticks: {min: 52, max: 54.5}}],
+                            yAxes: [{ticks: {min: Math.floor(Math.min(...humidityValues) * 0.95), max: Math.ceil(Math.max(...humidityValues) * 1.05)}}],
                         }
                     }
                 });
